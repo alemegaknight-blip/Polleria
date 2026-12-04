@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "PMV SaaS Multi-Empresa y Multi-Sucursal (Piloto: Portobello Pastas Chicken Grill) compatible con GitHub Pages y ejecución local",
+  "description": "PMV SaaS Multi-Empresa y Multi-Sucursal (Piloto: Portobello Pastas Chicken Grill) compatible con GitHub Pages y ejecuci\u00f3n local",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc --noEmit && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },

@@ -7,7 +7,6 @@ build/
 coverage/
 
 # Variables de entorno y secretos locales
-.env
 .env*.local
 
 # Logs y temporales
@@ -18,3 +17,4 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 *.tsbuildinfo
+config.bat
